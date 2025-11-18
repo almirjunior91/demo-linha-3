@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_a9dded6a012302dd8886a2f0650695c8 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    
+                    <style>
+                        .foliumtooltip {
+                            
+                        }
+                       .foliumtooltip table{
+                            margin: auto;
+                        }
+                        .foliumtooltip tr{
+                            text-align: left;
+                        }
+                        .foliumtooltip th{
+                            padding: 2px; padding-right: 8px;
+                        }
+                    </style>
+            
+    
+                    <style>
+                        .foliumtooltip {
+                            
+                        }
+                       .foliumtooltip table{
+                            margin: auto;
+                        }
+                        .foliumtooltip tr{
+                            text-align: left;
+                        }
+                        .foliumtooltip th{
+                            padding: 2px; padding-right: 8px;
+                        }
+                    </style>
+            
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_a9dded6a012302dd8886a2f0650695c8" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_a9dded6a012302dd8886a2f0650695c8 = L.map(
+                "map_a9dded6a012302dd8886a2f0650695c8",
+                {
+                    center: [-22.913466999999997, -43.0366777883606],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_a9dded6a012302dd8886a2f0650695c8);
+
+            
+
+        
+    
+            var tile_layer_271d7afe0a0d0871ea2aab423bd14c52 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_271d7afe0a0d0871ea2aab423bd14c52.addTo(map_a9dded6a012302dd8886a2f0650695c8);
+        
+    
+            map_a9dded6a012302dd8886a2f0650695c8.fitBounds(
+                [[-22.969996, -43.088757373016364], [-22.856938, -42.984598203704834]],
+                {}
+            );
+        
+    
+        function geo_json_686adbadaa03faf5e74850e36b2e89e9_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"fillOpacity": 0.5, "weight": 2};
+            }
+        }
+        function geo_json_686adbadaa03faf5e74850e36b2e89e9_highlighter(feature) {
+            switch(feature.id) {
+                default:
+                    return {"fillOpacity": 0.75};
+            }
+        }
+        function geo_json_686adbadaa03faf5e74850e36b2e89e9_pointToLayer(feature, latlng) {
+            var opts = {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#3388ff",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 2,
+};
+            
+            let style = geo_json_686adbadaa03faf5e74850e36b2e89e9_styler(feature)
+            Object.assign(opts, style)
+            
+            return new L.CircleMarker(latlng, opts)
+        }
+
+        function geo_json_686adbadaa03faf5e74850e36b2e89e9_onEachFeature(feature, layer) {
+
+            layer.on({
+                mouseout: function(e) {
+                    if(typeof e.target.setStyle === "function"){
+                            geo_json_686adbadaa03faf5e74850e36b2e89e9.resetStyle(e.target);
+                    }
+                },
+                mouseover: function(e) {
+                    if(typeof e.target.setStyle === "function"){
+                        const highlightStyle = geo_json_686adbadaa03faf5e74850e36b2e89e9_highlighter(e.target.feature)
+                        e.target.setStyle(highlightStyle);
+                    }
+                },
+            });
+        };
+        var geo_json_686adbadaa03faf5e74850e36b2e89e9 = L.geoJson(null, {
+                onEachFeature: geo_json_686adbadaa03faf5e74850e36b2e89e9_onEachFeature,
+            
+                style: geo_json_686adbadaa03faf5e74850e36b2e89e9_styler,
+                pointToLayer: geo_json_686adbadaa03faf5e74850e36b2e89e9_pointToLayer,
+            ...{
+}
+        });
+
+        function geo_json_686adbadaa03faf5e74850e36b2e89e9_add (data) {
+            geo_json_686adbadaa03faf5e74850e36b2e89e9
+                .addData(data);
+        }
+            geo_json_686adbadaa03faf5e74850e36b2e89e9_add({"bbox": [-43.088757373016364, -22.969996, -42.984598203704834, -22.856938], "features": [{"bbox": [-43.02901491465577, -22.958924312656887, -43.02901491465577, -22.958924312656887], "geometry": {"coordinates": [-43.02901491465577, -22.958924312656887], "type": "Point"}, "id": "3", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Ida", "id_ponto": 8788434, "nome_ponto": "Estrada Francisco Da Cruz Nunes, 10746-10870"}, "type": "Feature"}, {"bbox": [-43.028136, -22.952266, -43.028136, -22.952266], "geometry": {"coordinates": [-43.028136, -22.952266], "type": "Point"}, "id": "6", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Ida", "id_ponto": 8788486, "nome_ponto": "Estrada Francisco Da Cruz Nunes, 410-468"}, "type": "Feature"}, {"bbox": [-43.029152, -22.950258, -43.029152, -22.950258], "geometry": {"coordinates": [-43.029152, -22.950258], "type": "Point"}, "id": "7", "properties": {"Cart\u00e3o Hash": 3, "Nome Sentido": "Ida", "id_ponto": 8788487, "nome_ponto": "Rua Monsieur Young, 3211"}, "type": "Feature"}, {"bbox": [-43.030462, -22.948059, -43.030462, -22.948059], "geometry": {"coordinates": [-43.030462, -22.948059], "type": "Point"}, "id": "8", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Ida", "id_ponto": 8788488, "nome_ponto": "Estrada Francisco Da Cruz Nunes, 9478-9548"}, "type": "Feature"}, {"bbox": [-43.039687, -22.967132, -43.039687, -22.967132], "geometry": {"coordinates": [-43.039687, -22.967132], "type": "Point"}, "id": "9", "properties": {"Cart\u00e3o Hash": 4, "Nome Sentido": "Ida", "id_ponto": 8788507, "nome_ponto": "Estrada Francisco Da Cruz Nunes, 12272-12346"}, "type": "Feature"}, {"bbox": [-43.033383, -22.964624, -43.033383, -22.964624], "geometry": {"coordinates": [-43.033383, -22.964624], "type": "Point"}, "id": "10", "properties": {"Cart\u00e3o Hash": 5, "Nome Sentido": "Ida", "id_ponto": 8788509, "nome_ponto": "Estrada Francisco Da Cruz Nunes, 11520-11736"}, "type": "Feature"}, {"bbox": [-43.02789375629516, -22.95544317159599, -43.02789375629516, -22.95544317159599], "geometry": {"coordinates": [-43.02789375629516, -22.95544317159599], "type": "Point"}, "id": "11", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Ida", "id_ponto": 8788512, "nome_ponto": "Estrada Francisco Da Cruz Nunes, 10378-10462"}, "type": "Feature"}, {"bbox": [-42.985545693348236, -22.901268363808388, -42.985545693348236, -22.901268363808388], "geometry": {"coordinates": [-42.985545693348236, -22.901268363808388], "type": "Point"}, "id": "24", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Ida", "id_ponto": 8811141, "nome_ponto": "Entrada De V\u00e1rzea Das Mo\u00e7as"}, "type": "Feature"}, {"bbox": [-43.018641, -22.856938, -43.018641, -22.856938], "geometry": {"coordinates": [-43.018641, -22.856938], "type": "Point"}, "id": "25", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Ida", "id_ponto": 8811160, "nome_ponto": "Avenida Doutor Eug\u00eanio Borges, 817-819"}, "type": "Feature"}, {"bbox": [-42.986085, -22.885042, -42.986085, -22.885042], "geometry": {"coordinates": [-42.986085, -22.885042], "type": "Point"}, "id": "26", "properties": {"Cart\u00e3o Hash": 7, "Nome Sentido": "Ida", "id_ponto": 9125434, "nome_ponto": "Rodovia Tronco Norte Fluminense, 2875-3025"}, "type": "Feature"}, {"bbox": [-42.99278, -22.877272, -42.99278, -22.877272], "geometry": {"coordinates": [-42.99278, -22.877272], "type": "Point"}, "id": "36", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Ida", "id_ponto": 13576897, "nome_ponto": "Avenida Doutor Eug\u00eanio Borges, 271-341"}, "type": "Feature"}, {"bbox": [-42.998611, -22.875968, -42.998611, -22.875968], "geometry": {"coordinates": [-42.998611, -22.875968], "type": "Point"}, "id": "37", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Ida", "id_ponto": 13576898, "nome_ponto": "Ponto Das Sete Cruzes - Sentido Niter\u00f3i"}, "type": "Feature"}, {"bbox": [-43.012376, -22.857724, -43.012376, -22.857724], "geometry": {"coordinates": [-43.012376, -22.857724], "type": "Point"}, "id": "38", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Ida", "id_ponto": 13576904, "nome_ponto": "Oasis"}, "type": "Feature"}, {"bbox": [-43.00031, -22.916343, -43.00031, -22.916343], "geometry": {"coordinates": [-43.00031, -22.916343], "type": "Point"}, "id": "39", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Ida", "id_ponto": 14002070, "nome_ponto": "Avenida Central Ewerton Xavier"}, "type": "Feature"}, {"bbox": [-43.031271, -22.945573, -43.031271, -22.945573], "geometry": {"coordinates": [-43.031271, -22.945573], "type": "Point"}, "id": "43", "properties": {"Cart\u00e3o Hash": 3, "Nome Sentido": "Ida", "id_ponto": 17951882, "nome_ponto": "Avenida Everton Xavier, 493-565"}, "type": "Feature"}, {"bbox": [-43.02978202680535, -22.943445580300185, -43.02978202680535, -22.943445580300185], "geometry": {"coordinates": [-43.02978202680535, -22.943445580300185], "type": "Point"}, "id": "44", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Ida", "id_ponto": 17951883, "nome_ponto": "Avenida Everton Xavier, 783-845"}, "type": "Feature"}, {"bbox": [-43.02834503514858, -22.94125620396643, -43.02834503514858, -22.94125620396643], "geometry": {"coordinates": [-43.02834503514858, -22.94125620396643], "type": "Point"}, "id": "45", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Ida", "id_ponto": 17951884, "nome_ponto": "Avenida Everton Xavier, 1063-1129"}, "type": "Feature"}, {"bbox": [-43.02651930759474, -22.938590535140637, -43.02651930759474, -22.938590535140637], "geometry": {"coordinates": [-43.02651930759474, -22.938590535140637], "type": "Point"}, "id": "46", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Ida", "id_ponto": 17951885, "nome_ponto": "Avenida Everton Xavier, 1417-1491"}, "type": "Feature"}, {"bbox": [-43.01003158232788, -22.926179042413185, -43.01003158232788, -22.926179042413185], "geometry": {"coordinates": [-43.01003158232788, -22.926179042413185], "type": "Point"}, "id": "47", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Ida", "id_ponto": 17951893, "nome_ponto": "Avenida Everton Xavier, 3665-3727"}, "type": "Feature"}, {"bbox": [-43.040133, -22.868801, -43.040133, -22.868801], "geometry": {"coordinates": [-43.040133, -22.868801], "type": "Point"}, "id": "55", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Ida", "id_ponto": 27116694, "nome_ponto": "Rodovia Rj-104 (Sentido Niter\u00f3i) | Passarela De Maria Paula"}, "type": "Feature"}, {"bbox": [-42.984598203704834, -22.908969061824966, -42.984598203704834, -22.908969061824966], "geometry": {"coordinates": [-42.984598203704834, -22.908969061824966], "type": "Point"}, "id": "56", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Ida", "id_ponto": 27116720, "nome_ponto": "Avenida Central Ewerton Xavier"}, "type": "Feature"}, {"bbox": [-42.985517, -22.906912, -42.985517, -22.906912], "geometry": {"coordinates": [-42.985517, -22.906912], "type": "Point"}, "id": "59", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Ida", "id_ponto": 27117346, "nome_ponto": "Estrada Velha De Maric\u00e1, 383-421"}, "type": "Feature"}, {"bbox": [-43.038921, -22.867702, -43.038921, -22.867702], "geometry": {"coordinates": [-43.038921, -22.867702], "type": "Point"}, "id": "70", "properties": {"Cart\u00e3o Hash": 3, "Nome Sentido": "Ida", "id_ponto": 35688728, "nome_ponto": "Rodovia Rj-104 (Sentido Niter\u00f3i) | Antigo Motel Fiesta"}, "type": "Feature"}, {"bbox": [-43.088757373016364, -22.881231653845887, -43.088757373016364, -22.881231653845887], "geometry": {"coordinates": [-43.088757373016364, -22.881231653845887], "type": "Point"}, "id": "71", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Ida", "id_ponto": 35688741, "nome_ponto": "Corredor Metropolitano - Esta\u00e7\u00e3o Horto (Sentido Ponte)"}, "type": "Feature"}, {"bbox": [-43.009817, -22.859879, -43.009817, -22.859879], "geometry": {"coordinates": [-43.009817, -22.859879], "type": "Point"}, "id": "72", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Ida", "id_ponto": 35689300, "nome_ponto": "Avenida Doutor Eug\u00eanio Borges, 1043-1053"}, "type": "Feature"}, {"bbox": [-43.008513, -22.862583, -43.008513, -22.862583], "geometry": {"coordinates": [-43.008513, -22.862583], "type": "Point"}, "id": "73", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Ida", "id_ponto": 35689302, "nome_ponto": "Passarela Do Arsenal"}, "type": "Feature"}, {"bbox": [-43.04346, -22.969996, -43.04346, -22.969996], "geometry": {"coordinates": [-43.04346, -22.969996], "type": "Point"}, "id": "75", "properties": {"Cart\u00e3o Hash": 39, "Nome Sentido": "Ida", "id_ponto": 39844394, "nome_ponto": "Ponto Final - Itaipu (Amparo)"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+    geo_json_686adbadaa03faf5e74850e36b2e89e9.bindTooltip(
+    function(layer){
+    let div = L.DomUtil.create('div');
+    
+    let handleObject = feature => {
+        if (feature === null) {
+            return '';
+        } else if (typeof(feature)=='object') {
+            return JSON.stringify(feature);
+        } else {
+            return feature;
+        }
+    }
+    let fields = ["id_ponto", "nome_ponto", "Nome Sentido", "Cart\u00e3o Hash"];
+    let aliases = ["id_ponto", "nome_ponto", "Nome Sentido", "Cart\u00e3o Hash"];
+    let table = '<table>' +
+        String(
+        fields.map(
+        (v,i)=>
+        `<tr>
+            <th>${aliases[i]}</th>
+            
+            <td>${handleObject(layer.feature.properties[v])}</td>
+        </tr>`).join(''))
+    +'</table>';
+    div.innerHTML=table;
+    
+    return div
+    }
+    ,{
+  "sticky": true,
+  "className": "foliumtooltip",
+});
+                     
+    
+            geo_json_686adbadaa03faf5e74850e36b2e89e9.addTo(map_a9dded6a012302dd8886a2f0650695c8);
+        
+    
+        function geo_json_53f353c3af74f8822325a8d8c3ea7972_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "red", "fillColor": "red", "fillOpacity": 0.5, "weight": 2};
+            }
+        }
+        function geo_json_53f353c3af74f8822325a8d8c3ea7972_highlighter(feature) {
+            switch(feature.id) {
+                default:
+                    return {"fillOpacity": 0.75};
+            }
+        }
+        function geo_json_53f353c3af74f8822325a8d8c3ea7972_pointToLayer(feature, latlng) {
+            var opts = {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#3388ff",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 2,
+};
+            
+            let style = geo_json_53f353c3af74f8822325a8d8c3ea7972_styler(feature)
+            Object.assign(opts, style)
+            
+            return new L.CircleMarker(latlng, opts)
+        }
+
+        function geo_json_53f353c3af74f8822325a8d8c3ea7972_onEachFeature(feature, layer) {
+
+            layer.on({
+                mouseout: function(e) {
+                    if(typeof e.target.setStyle === "function"){
+                            geo_json_53f353c3af74f8822325a8d8c3ea7972.resetStyle(e.target);
+                    }
+                },
+                mouseover: function(e) {
+                    if(typeof e.target.setStyle === "function"){
+                        const highlightStyle = geo_json_53f353c3af74f8822325a8d8c3ea7972_highlighter(e.target.feature)
+                        e.target.setStyle(highlightStyle);
+                    }
+                },
+            });
+        };
+        var geo_json_53f353c3af74f8822325a8d8c3ea7972 = L.geoJson(null, {
+                onEachFeature: geo_json_53f353c3af74f8822325a8d8c3ea7972_onEachFeature,
+            
+                style: geo_json_53f353c3af74f8822325a8d8c3ea7972_styler,
+                pointToLayer: geo_json_53f353c3af74f8822325a8d8c3ea7972_pointToLayer,
+            ...{
+}
+        });
+
+        function geo_json_53f353c3af74f8822325a8d8c3ea7972_add (data) {
+            geo_json_53f353c3af74f8822325a8d8c3ea7972
+                .addData(data);
+        }
+            geo_json_53f353c3af74f8822325a8d8c3ea7972_add({"bbox": [-43.126327, -22.967156, -42.98467979265976, -22.856441], "features": [{"bbox": [-43.030549, -22.948344, -43.030549, -22.948344], "geometry": {"coordinates": [-43.030549, -22.948344], "type": "Point"}, "id": "0", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 8788421, "nome_ponto": "Estrada Francisco Da Cruz Nunes, 2686"}, "type": "Feature"}, {"bbox": [-43.02830815242203, -22.95515544516237, -43.02830815242203, -22.95515544516237], "geometry": {"coordinates": [-43.02830815242203, -22.95515544516237], "type": "Point"}, "id": "1", "properties": {"Cart\u00e3o Hash": 6, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 8788423, "nome_ponto": "Estrada Francisco Da Cruz Nunes, 10339-10375"}, "type": "Feature"}, {"bbox": [-43.0300301305696, -22.959415790636786, -43.0300301305696, -22.959415790636786], "geometry": {"coordinates": [-43.0300301305696, -22.959415790636786], "type": "Point"}, "id": "2", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 8788425, "nome_ponto": "Estrada Francisco Da Cruz Nunes, 10871-10881"}, "type": "Feature"}, {"bbox": [-43.037247, -22.966301, -43.037247, -22.966301], "geometry": {"coordinates": [-43.037247, -22.966301], "type": "Point"}, "id": "4", "properties": {"Cart\u00e3o Hash": 3, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 8788452, "nome_ponto": "Estrada Francisco Da Cruz Nunes, 12033-12103"}, "type": "Feature"}, {"bbox": [-43.040013, -22.967156, -43.040013, -22.967156], "geometry": {"coordinates": [-43.040013, -22.967156], "type": "Point"}, "id": "5", "properties": {"Cart\u00e3o Hash": 5, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 8788453, "nome_ponto": "Estrada Francisco Da Cruz Nunes, 12271-12345"}, "type": "Feature"}, {"bbox": [-43.126327, -22.890372, -43.126327, -22.890372], "geometry": {"coordinates": [-43.126327, -22.890372], "type": "Point"}, "id": "12", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 8788515, "nome_ponto": "Terminal Jo\u00e3o Goulart - Plataforma 6 (Lil\u00e1s)"}, "type": "Feature"}, {"bbox": [-43.124686, -22.886842, -43.124686, -22.886842], "geometry": {"coordinates": [-43.124686, -22.886842], "type": "Point"}, "id": "13", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 8788528, "nome_ponto": "Avenida Visconde Do Rio Branco, 139"}, "type": "Feature"}, {"bbox": [-43.121994, -22.884976, -43.121994, -22.884976], "geometry": {"coordinates": [-43.121994, -22.884976], "type": "Point"}, "id": "14", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 8788531, "nome_ponto": "Rodovi\u00e1ria De Niter\u00f3i (Linhas Municipais E Intermunicipais Para O Rio)"}, "type": "Feature"}, {"bbox": [-43.111815, -22.881693, -43.111815, -22.881693], "geometry": {"coordinates": [-43.111815, -22.881693], "type": "Point"}, "id": "15", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 8788559, "nome_ponto": "Avenida Feliciano Sodr\u00e9, 124-330"}, "type": "Feature"}, {"bbox": [-43.089718, -22.88121, -43.089718, -22.88121], "geometry": {"coordinates": [-43.089718, -22.88121], "type": "Point"}, "id": "16", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 8788582, "nome_ponto": "Corredor Metropolitano - Esta\u00e7\u00e3o Horto (Sentido Caixa D\u0027\u00c1gua)"}, "type": "Feature"}, {"bbox": [-43.080273, -22.881553, -43.080273, -22.881553], "geometry": {"coordinates": [-43.080273, -22.881553], "type": "Point"}, "id": "17", "properties": {"Cart\u00e3o Hash": 5, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 8788610, "nome_ponto": "Corredor Metropolitano - Esta\u00e7\u00e3o Getulinho (Sentido Caixa D\u0027\u00c1gua)"}, "type": "Feature"}, {"bbox": [-43.028381, -22.952382, -43.028381, -22.952382], "geometry": {"coordinates": [-43.028381, -22.952382], "type": "Point"}, "id": "18", "properties": {"Cart\u00e3o Hash": 4, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 8788638, "nome_ponto": "Col\u00e9gio Alcina"}, "type": "Feature"}, {"bbox": [-43.055023, -22.876798, -43.055023, -22.876798], "geometry": {"coordinates": [-43.055023, -22.876798], "type": "Point"}, "id": "19", "properties": {"Cart\u00e3o Hash": 8, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 8811105, "nome_ponto": "Rodovia Rj-104 (Sentido Manilha) | Entrada Da Cova Da On\u00e7a"}, "type": "Feature"}, {"bbox": [-43.049153, -22.872695, -43.049153, -22.872695], "geometry": {"coordinates": [-43.049153, -22.872695], "type": "Point"}, "id": "20", "properties": {"Cart\u00e3o Hash": 3, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 8811106, "nome_ponto": "Rodovia Rj-104 (Sentido Manilha) | Passarela De Santa B\u00e1rbara"}, "type": "Feature"}, {"bbox": [-43.028426, -22.859775, -43.028426, -22.859775], "geometry": {"coordinates": [-43.028426, -22.859775], "type": "Point"}, "id": "21", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 8811113, "nome_ponto": "Rodovia Rj-104 (Sentido Manilha) | Supermercado Bom Dep\u00f3sito"}, "type": "Feature"}, {"bbox": [-43.025344, -22.856545, -43.025344, -22.856545], "geometry": {"coordinates": [-43.025344, -22.856545], "type": "Point"}, "id": "22", "properties": {"Cart\u00e3o Hash": 4, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 8811114, "nome_ponto": "Rodovia Rj-104 (Sentido Manilha) | Passarela De Tribob\u00f3"}, "type": "Feature"}, {"bbox": [-42.987657, -22.891432, -42.987657, -22.891432], "geometry": {"coordinates": [-42.987657, -22.891432], "type": "Point"}, "id": "23", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 8811140, "nome_ponto": "Entrada De Rio D\u0027Ouro"}, "type": "Feature"}, {"bbox": [-43.012687, -22.857842, -43.012687, -22.857842], "geometry": {"coordinates": [-43.012687, -22.857842], "type": "Point"}, "id": "27", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 13576878, "nome_ponto": "Churrascaria Quer\u00eancia"}, "type": "Feature"}, {"bbox": [-43.009816, -22.860543, -43.009816, -22.860543], "geometry": {"coordinates": [-43.009816, -22.860543], "type": "Point"}, "id": "28", "properties": {"Cart\u00e3o Hash": 5, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 13576879, "nome_ponto": "Supermarket Arsenal"}, "type": "Feature"}, {"bbox": [-43.008283, -22.863883, -43.008283, -22.863883], "geometry": {"coordinates": [-43.008283, -22.863883], "type": "Point"}, "id": "29", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 13576880, "nome_ponto": "Avenida Doutor Eug\u00eanio Borges, 1146"}, "type": "Feature"}, {"bbox": [-43.007129, -22.866315, -43.007129, -22.866315], "geometry": {"coordinates": [-43.007129, -22.866315], "type": "Point"}, "id": "30", "properties": {"Cart\u00e3o Hash": 6, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 13576881, "nome_ponto": "Hartmman"}, "type": "Feature"}, {"bbox": [-43.005338, -22.869948, -43.005338, -22.869948], "geometry": {"coordinates": [-43.005338, -22.869948], "type": "Point"}, "id": "31", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 13576883, "nome_ponto": "Garagem Da Rio Ouro"}, "type": "Feature"}, {"bbox": [-42.989824, -22.877747, -42.989824, -22.877747], "geometry": {"coordinates": [-42.989824, -22.877747], "type": "Point"}, "id": "32", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 13576888, "nome_ponto": "Avenida Eug\u00eanio Borges, 486-492"}, "type": "Feature"}, {"bbox": [-42.986246, -22.880065, -42.986246, -22.880065], "geometry": {"coordinates": [-42.986246, -22.880065], "type": "Point"}, "id": "33", "properties": {"Cart\u00e3o Hash": 3, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 13576889, "nome_ponto": "Curva Do Vento"}, "type": "Feature"}, {"bbox": [-42.988322, -22.88774, -42.988322, -22.88774], "geometry": {"coordinates": [-42.988322, -22.88774], "type": "Point"}, "id": "34", "properties": {"Cart\u00e3o Hash": 6, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 13576890, "nome_ponto": "Posto De Sa\u00fade Do Rio Do Ouro"}, "type": "Feature"}, {"bbox": [-42.986809, -22.89715, -42.986809, -22.89715], "geometry": {"coordinates": [-42.986809, -22.89715], "type": "Point"}, "id": "35", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 13576891, "nome_ponto": "Rodovia Tronco Norte Fluminense, 20"}, "type": "Feature"}, {"bbox": [-42.985784406508174, -22.901972540775883, -42.985784406508174, -22.901972540775883], "geometry": {"coordinates": [-42.985784406508174, -22.901972540775883], "type": "Point"}, "id": "40", "properties": {"Cart\u00e3o Hash": 3, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 14002193, "nome_ponto": "Entrada De V\u00e1rzea Das Mo\u00e7as"}, "type": "Feature"}, {"bbox": [-42.985642, -22.906845, -42.985642, -22.906845], "geometry": {"coordinates": [-42.985642, -22.906845], "type": "Point"}, "id": "41", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 14002195, "nome_ponto": "Rua Argemiro Azevedo, 283-401"}, "type": "Feature"}, {"bbox": [-43.006958, -22.923704, -43.006958, -22.923704], "geometry": {"coordinates": [-43.006958, -22.923704], "type": "Point"}, "id": "42", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 14002197, "nome_ponto": "Avenida Ewerton Xavier, 4072-4180"}, "type": "Feature"}, {"bbox": [-43.00789086540368, -22.92439780004771, -43.00789086540368, -22.92439780004771], "geometry": {"coordinates": [-43.00789086540368, -22.92439780004771], "type": "Point"}, "id": "48", "properties": {"Cart\u00e3o Hash": 3, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 20438342, "nome_ponto": "Estrada Alceb\u00edades Pinto, 61"}, "type": "Feature"}, {"bbox": [-43.00905173009415, -22.925146797078636, -43.00905173009415, -22.925146797078636], "geometry": {"coordinates": [-43.00905173009415, -22.925146797078636], "type": "Point"}, "id": "49", "properties": {"Cart\u00e3o Hash": 3, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 20438343, "nome_ponto": "Avenida Ewerton Xavier, 3882-3934"}, "type": "Feature"}, {"bbox": [-43.017835, -22.93142, -43.017835, -22.93142], "geometry": {"coordinates": [-43.017835, -22.93142], "type": "Point"}, "id": "50", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 20438346, "nome_ponto": "Avenida Ewerton Xavier, 2670-2744"}, "type": "Feature"}, {"bbox": [-43.02188211293956, -22.934278524825952, -43.02188211293956, -22.934278524825952], "geometry": {"coordinates": [-43.02188211293956, -22.934278524825952], "type": "Point"}, "id": "51", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 20438348, "nome_ponto": "Avenida Ewerton Xavier, 2178-2244"}, "type": "Feature"}, {"bbox": [-43.028317, -22.940997, -43.028317, -22.940997], "geometry": {"coordinates": [-43.028317, -22.940997], "type": "Point"}, "id": "52", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 20438351, "nome_ponto": "Avenida Ewerton Xavier, 1130-1176"}, "type": "Feature"}, {"bbox": [-43.02975752694157, -22.943115672622547, -43.02975752694157, -22.943115672622547], "geometry": {"coordinates": [-43.02975752694157, -22.943115672622547], "type": "Point"}, "id": "53", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 20438352, "nome_ponto": "Avenida Ewerton Xavier, 846-848"}, "type": "Feature"}, {"bbox": [-43.030285, -22.96213, -43.030285, -22.96213], "geometry": {"coordinates": [-43.030285, -22.96213], "type": "Point"}, "id": "54", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 27115667, "nome_ponto": "Estrada Francisco Da Cruz Nunes, 11302"}, "type": "Feature"}, {"bbox": [-43.000812, -22.916402, -43.000812, -22.916402], "geometry": {"coordinates": [-43.000812, -22.916402], "type": "Point"}, "id": "57", "properties": {"Cart\u00e3o Hash": 3, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 27116937, "nome_ponto": "Avenida Central Ewerton Xavier, 6086"}, "type": "Feature"}, {"bbox": [-42.98467979265976, -22.90853988033405, -42.98467979265976, -22.90853988033405], "geometry": {"coordinates": [-42.98467979265976, -22.90853988033405], "type": "Point"}, "id": "58", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 27117211, "nome_ponto": "Estrada Velha De Maric\u00e1, 424-430"}, "type": "Feature"}, {"bbox": [-43.020282, -22.856441, -43.020282, -22.856441], "geometry": {"coordinates": [-43.020282, -22.856441], "type": "Point"}, "id": "60", "properties": {"Cart\u00e3o Hash": 3, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 27118077, "nome_ponto": "Avenida Doutor Eug\u00eanio Borges, 329"}, "type": "Feature"}, {"bbox": [-42.98687, -22.895148, -42.98687, -22.895148], "geometry": {"coordinates": [-42.98687, -22.895148], "type": "Point"}, "id": "61", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 27118139, "nome_ponto": "Rodovia Tronco Norte Fluminense, 26"}, "type": "Feature"}, {"bbox": [-42.987965, -22.878697, -42.987965, -22.878697], "geometry": {"coordinates": [-42.987965, -22.878697], "type": "Point"}, "id": "62", "properties": {"Cart\u00e3o Hash": 7, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 27118142, "nome_ponto": "Rodovia Tronco Norte Fluminense, 1010-1174"}, "type": "Feature"}, {"bbox": [-42.988896131045074, -22.911383960080045, -42.988896131045074, -22.911383960080045], "geometry": {"coordinates": [-42.988896131045074, -22.911383960080045], "type": "Point"}, "id": "63", "properties": {"Cart\u00e3o Hash": 3, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 27118338, "nome_ponto": "Avenida Ewerton Da Costa Xavier"}, "type": "Feature"}, {"bbox": [-43.068489, -22.883217, -43.068489, -22.883217], "geometry": {"coordinates": [-43.068489, -22.883217], "type": "Point"}, "id": "64", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 35688633, "nome_ponto": "Rodovia Amaral Peixoto | Caramujo - Sentido Manilha"}, "type": "Feature"}, {"bbox": [-43.061109, -22.882499, -43.061109, -22.882499], "geometry": {"coordinates": [-43.061109, -22.882499], "type": "Point"}, "id": "65", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 35688635, "nome_ponto": "Rodovia Rj-104 (Sentido Manilha) | Rua Ernani Moreira Franco"}, "type": "Feature"}, {"bbox": [-43.058303, -22.881803, -43.058303, -22.881803], "geometry": {"coordinates": [-43.058303, -22.881803], "type": "Point"}, "id": "66", "properties": {"Cart\u00e3o Hash": 4, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 35688636, "nome_ponto": "Rodovia Rj-104 (Sentido Manilha) | Garagem 1001"}, "type": "Feature"}, {"bbox": [-43.040272, -22.869139, -43.040272, -22.869139], "geometry": {"coordinates": [-43.040272, -22.869139], "type": "Point"}, "id": "67", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 35688640, "nome_ponto": "Rodovia Rj-104 (Sentido Manilha) | Passarela De Maria Paula"}, "type": "Feature"}, {"bbox": [-43.035286, -22.865238, -43.035286, -22.865238], "geometry": {"coordinates": [-43.035286, -22.865238], "type": "Point"}, "id": "68", "properties": {"Cart\u00e3o Hash": 5, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 35688643, "nome_ponto": "Rodovia Rj-104 (Sentido Manilha) | Rua S\u00e3o Sebasti\u00e3o"}, "type": "Feature"}, {"bbox": [-43.033164512897486, -22.862960665344843, -43.033164512897486, -22.862960665344843], "geometry": {"coordinates": [-43.033164512897486, -22.862960665344843], "type": "Point"}, "id": "69", "properties": {"Cart\u00e3o Hash": 2, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 35688646, "nome_ponto": "Rodovia Rj-104 | Adhonep - Sentido Manilha"}, "type": "Feature"}, {"bbox": [-42.997398, -22.87661, -42.997398, -22.87661], "geometry": {"coordinates": [-42.997398, -22.87661], "type": "Point"}, "id": "74", "properties": {"Cart\u00e3o Hash": 1, "Nome Sentido": "Volta", "__folium_color": "red", "id_ponto": 35689315, "nome_ponto": "Avenida Eug\u00eanio Borges, 68-98"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+    geo_json_53f353c3af74f8822325a8d8c3ea7972.bindTooltip(
+    function(layer){
+    let div = L.DomUtil.create('div');
+    
+    let handleObject = feature => {
+        if (feature === null) {
+            return '';
+        } else if (typeof(feature)=='object') {
+            return JSON.stringify(feature);
+        } else {
+            return feature;
+        }
+    }
+    let fields = ["id_ponto", "nome_ponto", "Nome Sentido", "Cart\u00e3o Hash"];
+    let aliases = ["id_ponto", "nome_ponto", "Nome Sentido", "Cart\u00e3o Hash"];
+    let table = '<table>' +
+        String(
+        fields.map(
+        (v,i)=>
+        `<tr>
+            <th>${aliases[i]}</th>
+            
+            <td>${handleObject(layer.feature.properties[v])}</td>
+        </tr>`).join(''))
+    +'</table>';
+    div.innerHTML=table;
+    
+    return div
+    }
+    ,{
+  "sticky": true,
+  "className": "foliumtooltip",
+});
+                     
+    
+            geo_json_53f353c3af74f8822325a8d8c3ea7972.addTo(map_a9dded6a012302dd8886a2f0650695c8);
+        
+</script>
+</html>
